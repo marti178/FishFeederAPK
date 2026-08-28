@@ -209,6 +209,7 @@ public class MainActivity extends Activity {
             rows[i].rationsPicker.setMaxValue(9);
             rows[i].rationsPicker.setValue(rows[i].rations);
 
+
             rationLayout.addView(rows[i].rationsPicker);
 
             line.addView(rationLayout);
