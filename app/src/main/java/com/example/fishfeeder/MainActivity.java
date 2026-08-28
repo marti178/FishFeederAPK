@@ -194,6 +194,7 @@ public class MainActivity extends Activity {
 
             params.setMargins(margen, 0, 0, 0);
 
+
             rationLayout.setLayoutParams(params);
             rationLayout.setOrientation(LinearLayout.VERTICAL);
 
