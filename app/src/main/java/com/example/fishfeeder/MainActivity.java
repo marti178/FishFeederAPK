@@ -213,6 +213,7 @@ public class MainActivity extends Activity {
 
             line.addView(rationLayout);
 
+
             root.addView(line);
         }
 
